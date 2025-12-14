@@ -1,0 +1,16 @@
+.nav {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.registrar {
+  color: #b6bdd9;
+}
+
+.under__res {
+  color: #b6bdd9;
+  margin-top: 0px;
+}

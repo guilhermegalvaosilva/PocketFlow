@@ -1,0 +1,96 @@
+:root {
+  /* Backgrounds */
+  --bg-main: #0e1626;
+  --bg-card: #2b3350;
+  --bg-input: #3a4166;
+
+  /* Primary / Accent */
+  --primary: #f6b26b;
+  --primary-hover: #e9a055;
+
+  /* Text */
+  --text-main: #ffffff;
+  --text-muted: #b6bdd9;
+  --text-placeholder: #8f96b3;
+
+  /* Borders & Details */
+  --border-soft: #424a6b;
+  --shadow-soft: rgba(0, 0, 0, 0.25);
+}
+* {
+  background-color: #0e1626;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.dados {
+  background-color: #2b3350;
+  color: #b6bdd9;
+}
+
+.login {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 400px;
+  height: 380px;
+  gap: 50px;
+  margin: 30px 50%;
+  border-radius: 6px;
+  align-items: center;
+  background-color: #2b3350;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+  background-color: #2b3350;
+}
+
+.input__done {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border-style: none;
+  box-shadow: #8f96b3 0px 2px 3px;
+  background-color: #2b3350;
+}
+.login__btn {
+  display: flex;
+  color: #8f96b3;
+  border-radius: 6px;
+  border-style: none;
+  box-shadow: #b6bdd9 0px 2px 2px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  height: 20px;
+  background-color: #2b3350;
+}
+
+.esqueceu {
+  color: #b6bdd9;
+  display: flex;
+  font-size: 10px;
+  margin-right: -200px;
+  background-color: #2b3350;
+}
+
+.date {
+  color: #b6bdd9;
+  background-color: #2b3350;
+  border-radius: 6px;
+  border-style: none;
+  box-shadow: #8f96b3 0px 2px 2px;
+}

@@ -1,0 +1,12 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 5px;
+  gap: 900px;
+  border-bottom: 1px solid var(--border-soft);
+}
+.title {
+  color: #ffffff;
+  font-size: 12px;
+  opacity: 0.2;
+}
